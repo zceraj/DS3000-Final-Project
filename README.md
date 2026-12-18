@@ -6,8 +6,8 @@ Using 500 randomly sampled artworks from the Met's public API, we predict whethe
 
 ## Where to find things
 
-- **Model 1:** [`model-1.ipynb`](model-1.ipynb). It produces Table 1 and Figure 1.
-- **Model 2:** [`RFClassifier.ipynb`](RFClassifier.ipynb). It produces Table 2 and Figure 2.
+- **Model 1:** [`model-1.ipynb`](model-1.ipynb)
+- **Model 2:** [`RFClassifier.ipynb`](RFClassifier.ipynb)
 - **Data collection and cleaning:** [`proof-of-concept.ipynb`](proof-of-concept.ipynb)
 - **Data:** [`met_sample.csv`](met_sample.csv)
 
